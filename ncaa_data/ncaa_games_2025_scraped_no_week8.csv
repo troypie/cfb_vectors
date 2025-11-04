@@ -1,0 +1,526 @@
+season,week,away_team,home_team,away_score,home_score
+2025,1,Iowa St.,Kansas St.,24,21
+2025,1,Idaho St.,UNLV,31,38
+2025,1,Fresno St.,Kansas,7,31
+2025,1,Sam Houston,Western Ky.,24,41
+2025,1,Stanford,Hawaii,20,23
+2025,1,Boise St.,South Fla.,7,34
+2025,1,Lafayette,Bowling Green,7,26
+2025,1,Ohio,Rutgers,31,34
+2025,1,East Carolina,NC State,17,24
+2025,1,Saint Francis,ULM,0,29
+2025,1,Delaware St.,Delaware,17,35
+2025,1,Wyoming,Akron,10,0
+2025,1,Jacksonville St.,UCF,10,17
+2025,1,UT Martin,Oklahoma St.,7,27
+2025,1,Central Ark.,Missouri,6,61
+2025,1,Elon,Duke,17,45
+2025,1,Buffalo,Minnesota,10,23
+2025,1,SFA,Houston,0,27
+2025,1,Alabama St.,UAB,42,52
+2025,1,Miami (OH),Wisconsin,0,17
+2025,1,Nebraska,Cincinnati,20,17
+2025,1,Stony Brook,San Diego St.,0,42
+2025,1,Western Ill.,Illinois,3,52
+2025,1,Tarleton St.,Army West Point,30,27
+2025,1,App State,Charlotte,34,11
+2025,1,Bethune-Cookman,FIU,9,42
+2025,1,Kennesaw St.,Wake Forest,9,10
+2025,1,Western Mich.,Michigan St.,6,23
+2025,1,Wagner,Kansas,7,46
+2025,1,Auburn,Baylor,38,24
+2025,1,Georgia Tech,Colorado,27,20
+2025,1,UNLV,Sam Houston,38,21
+2025,1,Central Mich.,San Jose St.,16,14
+2025,1,Texas,Ohio St.,7,14
+2025,1,Nevada,Penn St.,11,46
+2025,1,LSU,Clemson,17,10
+2025,1,Marshall,Georgia,7,45
+2025,1,Montana St.,Oregon,13,59
+2025,1,Alabama,Florida St.,17,31
+2025,1,Northern Ariz.,Arizona St.,19,38
+2025,1,New Mexico,Michigan,17,34
+2025,1,LIU,Florida,0,55
+2025,1,East Texas A&M,SMU,13,42
+2025,1,North Dakota,Kansas St.,35,38
+2025,1,Illinois St.,Oklahoma,3,35
+2025,1,UTSA,Texas A&M,24,42
+2025,1,Old Dominion,Indiana,14,27
+2025,1,Georgia St.,Ole Miss,7,63
+2025,1,South Dakota,Iowa St.,7,55
+2025,1,Ark.-Pine Bluff,Texas Tech,7,67
+2025,1,Syracuse,Tennessee,26,45
+2025,1,VMI,Navy,7,52
+2025,1,Fla. Atlantic,Maryland,7,39
+2025,1,Merrimack,Kent St.,17,21
+2025,1,Duquesne,Pittsburgh,9,61
+2025,1,Northwestern,Tulane,3,23
+2025,1,Ball St.,Purdue,0,31
+2025,1,Mississippi St.,Southern Miss.,34,17
+2025,1,Toledo,Kentucky,16,24
+2025,1,Robert Morris,West Virginia,3,45
+2025,1,Central Conn. St.,UConn,13,59
+2025,1,Fordham,Boston College,10,66
+2025,1,Eastern Ky.,Louisville,17,51
+2025,1,Holy Cross,NIU,17,19
+2025,1,Temple,Massachusetts,42,10
+2025,1,Bucknell,Air Force,13,49
+2025,1,Maine,Liberty,7,28
+2025,1,Alabama A&M,Arkansas,7,52
+2025,1,Chattanooga,Memphis,10,45
+2025,1,UAlbany,Iowa,7,34
+2025,1,Coastal Carolina,Virginia,7,48
+2025,1,Weber St.,James Madison,10,45
+2025,1,North Ala.,Western Ky.,6,55
+2025,1,Southeast Mo. St.,Arkansas St.,24,42
+2025,1,Morgan St.,South Alabama,21,38
+2025,1,Nicholls,Troy,20,38
+2025,1,Austin Peay,Middle Tenn.,34,14
+2025,1,Charleston So.,Vanderbilt,3,45
+2025,1,Southeastern La.,Louisiana Tech,0,24
+2025,1,UTEP,Utah St.,16,28
+2025,1,Missouri St.,Southern California,13,73
+2025,1,Rice,Louisiana,14,12
+2025,1,Abilene Christian,Tulsa,7,35
+2025,1,Lamar University,North Texas,0,51
+2025,1,Eastern Mich.,Texas St.,27,52
+2025,1,Bryant,New Mexico St.,3,19
+2025,1,Portland St.,BYU,0,69
+2025,1,Ga. Southern,Fresno St.,14,42
+2025,1,Idaho,Washington St.,10,13
+2025,1,California,Oregon St.,34,15
+2025,1,Hawaii,Arizona,6,40
+2025,1,Colorado St.,Washington,21,38
+2025,1,Utah,UCLA,43,10
+2025,1,Notre Dame,Miami (FL),24,27
+2025,1,Virginia Tech,South Carolina,11,24
+2025,1,TCU,North Carolina,48,14
+2025,2,James Madison,Louisville,14,28
+2025,2,Western Ill.,Northwestern,7,42
+2025,2,NIU,Maryland,9,20
+2025,2,Eastern Wash.,Boise St.,14,51
+2025,2,Grambling,Ohio St.,0,70
+2025,2,FIU,Penn St.,0,34
+2025,2,Louisiana Tech,LSU,7,23
+2025,2,Austin Peay,Georgia,6,28
+2025,2,Bethune-Cookman,Miami (FL),3,45
+2025,2,Oklahoma St.,Oregon,3,69
+2025,2,San Jose St.,Texas,7,38
+2025,2,Troy,Clemson,16,27
+2025,2,South Carolina St.,South Carolina,10,38
+2025,2,Illinois,Duke,45,19
+2025,2,Arizona St.,Mississippi St.,20,24
+2025,2,South Fla.,Florida,18,16
+2025,2,East Texas A&M,Florida St.,3,77
+2025,2,Michigan,Oklahoma,13,24
+2025,2,Iowa,Iowa St.,13,16
+2025,2,Baylor,SMU,48,45
+2025,2,Utah St.,Texas A&M,22,44
+2025,2,Ole Miss,Kentucky,30,23
+2025,2,ULM,Alabama,0,73
+2025,2,ETSU,Tennessee,17,72
+2025,2,Kennesaw St.,Indiana,9,56
+2025,2,Kent St.,Texas Tech,14,62
+2025,2,Cal Poly,Utah,9,63
+2025,2,UConn,Syracuse,20,27
+2025,2,Virginia,NC State,31,35
+2025,2,Central Mich.,Pittsburgh,17,45
+2025,2,Liberty,Jacksonville St.,24,34
+2025,2,Northwestern St.,Minnesota,0,66
+2025,2,Howard,Temple,7,55
+2025,2,Western Caro.,Wake Forest,10,42
+2025,2,Idaho St.,New Mexico,22,32
+2025,2,Gardner-Webb,Georgia Tech,12,59
+2025,2,Texas St.,UTSA,43,36
+2025,2,Saint Francis,Buffalo,6,45
+2025,2,UAB,Navy,24,38
+2025,2,Delaware,Colorado,7,31
+2025,2,Fresno St.,Oregon St.,36,27
+2025,2,Bowling Green,Cincinnati,20,34
+2025,2,Miami (OH),Rutgers,17,45
+2025,2,Bryant,Massachusetts,27,26
+2025,2,Lindenwood,App State,13,20
+2025,2,North Texas,Western Mich.,33,30
+2025,2,Kansas,Missouri,31,42
+2025,2,Middle Tenn.,Wisconsin,10,42
+2025,2,UNI,Wyoming,7,31
+2025,2,West Virginia,Ohio,10,17
+2025,2,Arkansas St.,Arkansas,14,56
+2025,2,Sacramento St.,Nevada,17,20
+2025,2,Jackson St.,Southern Miss.,20,38
+2025,2,Missouri St.,Marshall,21,20
+2025,2,Campbell,East Carolina,3,56
+2025,2,Texas Southern,California,3,35
+2025,2,Florida A&M,Fla. Atlantic,14,56
+2025,2,N.C. Central,Old Dominion,6,54
+2025,2,Army West Point,Kansas St.,24,21
+2025,2,Memphis,Georgia St.,38,16
+2025,2,Tulane,South Alabama,33,31
+2025,2,Houston,Rice,35,9
+2025,2,Western Ky.,Toledo,21,45
+2025,2,N.C. A&T,UCF,7,68
+2025,2,North Carolina,Charlotte,20,3
+2025,2,Northern Colo.,Colorado St.,17,21
+2025,2,LIU,Eastern Mich.,28,23
+2025,2,Ball St.,Auburn,3,42
+2025,2,Boston College,Michigan St.,40,42
+2025,2,Southern Ill.,Purdue,17,34
+2025,2,Charleston So.,Coastal Carolina,0,13
+2025,2,Akron,Nebraska,0,68
+2025,2,Ga. Southern,Southern California,20,59
+2025,2,Vanderbilt,Virginia Tech,44,20
+2025,2,McNeese,Louisiana,10,34
+2025,2,UCLA,UNLV,23,30
+2025,2,Tulsa,New Mexico St.,14,21
+2025,2,UT Martin,UTEP,17,42
+2025,2,Weber St.,Arizona,3,48
+2025,2,Stanford,BYU,3,27
+2025,2,San Diego St.,Washington St.,13,36
+2025,2,UC Davis,Washington,10,70
+2025,2,Sam Houston,Hawaii,20,37
+2025,3,NC State,Wake Forest,34,24
+2025,3,Indiana St.,Indiana,0,73
+2025,3,Colgate,Syracuse,24,66
+2025,3,Colorado,Houston,20,36
+2025,3,Kansas St.,Arizona,17,23
+2025,3,New Mexico,UCLA,35,10
+2025,3,Ohio,Ohio St.,9,37
+2025,3,Villanova,Penn St.,6,52
+2025,3,Florida,LSU,10,20
+2025,3,Oregon,Northwestern,34,14
+2025,3,South Fla.,Miami (FL),12,49
+2025,3,Georgia,Tennessee,44,41
+2025,3,UTEP,Texas,10,27
+2025,3,Texas A&M,Notre Dame,41,40
+2025,3,Western Mich.,Illinois,0,38
+2025,3,Vanderbilt,South Carolina,31,7
+2025,3,Clemson,Georgia Tech,21,24
+2025,3,Oklahoma,Temple,42,3
+2025,3,Iowa St.,Arkansas St.,24,16
+2025,3,Arkansas,Ole Miss,35,41
+2025,3,Wisconsin,Alabama,14,38
+2025,3,Utah,Wyoming,31,6
+2025,3,Oregon St.,Texas Tech,14,45
+2025,3,Central Mich.,Michigan,3,63
+2025,3,South Alabama,Auburn,15,31
+2025,3,Louisiana,Missouri,10,52
+2025,3,Memphis,Troy,28,7
+2025,3,Buffalo,Kent St.,31,28
+2025,3,Samford,Baylor,7,42
+2025,3,Towson,Maryland,17,44
+2025,3,Houston Christian,Nebraska,7,59
+2025,3,William & Mary,Virginia,16,55
+2025,3,New Hampshire,Ball St.,29,34
+2025,3,UConn,Delaware,41,44
+2025,3,Richmond,North Carolina,6,41
+2025,3,Youngstown St.,Michigan St.,24,41
+2025,3,Norfolk St.,Rutgers,10,60
+2025,3,Pittsburgh,West Virginia,24,31
+2025,3,Washington St.,North Texas,10,59
+2025,3,SMU,Missouri St.,28,10
+2025,3,Southern California,Purdue,33,17
+2025,3,UIW,UTSA,20,48
+2025,3,Morgan St.,Toledo,0,60
+2025,3,Northwestern St.,Cincinnati,0,70
+2025,3,Liberty,Bowling Green,13,23
+2025,3,Middle Tenn.,Nevada,14,13
+2025,3,Eastern Ky.,Marshall,7,38
+2025,3,Monmouth,Charlotte,35,42
+2025,3,Fla. Atlantic,FIU,28,38
+2025,3,Merrimack,Kennesaw St.,13,27
+2025,3,Alcorn,Mississippi St.,0,63
+2025,3,Murray St.,Georgia St.,21,37
+2025,3,App State,Southern Miss.,22,38
+2025,3,Old Dominion,Virginia Tech,45,26
+2025,3,Prairie View,Rice,17,38
+2025,3,New Mexico St.,Louisiana Tech,14,49
+2025,3,East Carolina,Coastal Carolina,38,0
+2025,3,Eastern Mich.,Kentucky,23,48
+2025,3,Massachusetts,Iowa,7,47
+2025,3,Navy,Tulsa,42,23
+2025,3,Abilene Christian,TCU,21,42
+2025,3,Jacksonville St.,Ga. Southern,34,41
+2025,3,Duke,Tulane,27,34
+2025,3,Akron,UAB,28,31
+2025,3,Air Force,Utah St.,30,49
+2025,3,Southern U.,Fresno St.,7,56
+2025,3,Boston College,Stanford,20,30
+2025,3,Texas St.,Arizona St.,15,34
+2025,3,Minnesota,California,14,27
+2025,3,Portland St.,Hawaii,3,23
+2025,4,Rice,Charlotte,28,17
+2025,4,Tulsa,Oklahoma St.,19,12
+2025,4,Iowa,Rutgers,38,28
+2025,4,Southeastern La.,LSU,10,56
+2025,4,Florida,Miami (FL),7,26
+2025,4,Oregon St.,Oregon,7,41
+2025,4,Kent St.,Florida St.,10,66
+2025,4,Sam Houston,Texas,0,55
+2025,4,Illinois,Indiana,10,63
+2025,4,Auburn,Oklahoma,17,24
+2025,4,Tulane,Ole Miss,10,45
+2025,4,UAB,Tennessee,24,56
+2025,4,Texas Tech,Utah,34,10
+2025,4,Temple,Georgia Tech,24,45
+2025,4,Georgia St.,Vanderbilt,21,70
+2025,4,Michigan,Nebraska,30,27
+2025,4,South Carolina,Missouri,20,29
+2025,4,Purdue,Notre Dame,30,56
+2025,4,Michigan St.,Southern California,31,45
+2025,4,Syracuse,Clemson,34,21
+2025,4,Maryland,Wisconsin,27,10
+2025,4,Bowling Green,Louisville,17,40
+2025,4,Arkansas,Memphis,31,32
+2025,4,UNLV,Miami (OH),41,38
+2025,4,SMU,TCU,24,35
+2025,4,Wofford,Virginia Tech,6,38
+2025,4,South Carolina St.,South Fla.,14,63
+2025,4,North Texas,Army West Point,45,38
+2025,4,Wagner,Central Mich.,10,49
+2025,4,Toledo,Western Mich.,13,14
+2025,4,Ball St.,UConn,25,31
+2025,4,Troy,Buffalo,21,17
+2025,4,Gardner-Webb,Ohio,35,52
+2025,4,Louisiana,Eastern Mich.,31,34
+2025,4,James Madison,Liberty,31,13
+2025,4,North Carolina,UCF,9,34
+2025,4,NC State,Duke,33,45
+2025,4,NIU,Mississippi St.,10,38
+2025,4,Idaho,San Jose St.,28,31
+2025,4,Duquesne,Akron,7,51
+2025,4,Arkansas St.,Kennesaw St.,21,28
+2025,4,Delaware,FIU,38,16
+2025,4,West Virginia,Kansas,10,41
+2025,4,Coastal Carolina,South Alabama,38,20
+2025,4,Murray St.,Jacksonville St.,10,45
+2025,4,Maine,Ga. Southern,17,45
+2025,4,Boise St.,Air Force,49,37
+2025,4,Nevada,Western Ky.,16,31
+2025,4,UT Martin,Missouri St.,10,42
+2025,4,Marshall,Middle Tenn.,42,28
+2025,4,Stanford,Virginia,20,48
+2025,4,Arizona St.,Baylor,27,24
+2025,4,BYU,East Carolina,34,13
+2025,4,Washington,Washington St.,59,24
+2025,4,Southern Miss.,Louisiana Tech,20,30
+2025,4,Nicholls,Texas St.,3,35
+2025,4,McNeese,Utah St.,7,48
+2025,4,ULM,UTEP,31,25
+2025,4,UTSA,Colorado St.,17,16
+2025,4,Wyoming,Colorado,20,37
+2025,4,California,San Diego St.,0,34
+2025,4,Fresno St.,Hawaii,23,21
+2025,5,Army West Point,East Carolina,6,28
+2025,5,Florida St.,Virginia,38,46
+2025,5,TCU,Arizona St.,24,27
+2025,5,Houston,Oregon St.,27,24
+2025,5,Ohio St.,Washington,24,6
+2025,5,Oregon,Penn St.,30,24
+2025,5,LSU,Ole Miss,19,24
+2025,5,Alabama,Georgia,24,21
+2025,5,Auburn,Texas A&M,10,16
+2025,5,Indiana,Iowa,20,15
+2025,5,Arizona,Iowa St.,14,39
+2025,5,Tennessee,Mississippi St.,41,34
+2025,5,Georgia Tech,Wake Forest,30,29
+2025,5,Utah St.,Vanderbilt,35,55
+2025,5,Massachusetts,Missouri,6,42
+2025,5,Southern California,Illinois,32,34
+2025,5,Notre Dame,Arkansas,56,13
+2025,5,BYU,Colorado,24,21
+2025,5,UCF,Kansas St.,20,34
+2025,5,Cincinnati,Kansas,37,34
+2025,5,South Alabama,North Texas,22,36
+2025,5,Rutgers,Minnesota,28,31
+2025,5,Duke,Syracuse,38,3
+2025,5,Bowling Green,Ohio,20,35
+2025,5,Louisville,Pittsburgh,34,27
+2025,5,Eastern Mich.,Central Mich.,13,24
+2025,5,Ga. Southern,James Madison,10,35
+2025,5,Arkansas St.,ULM,16,28
+2025,5,UCLA,Northwestern,14,17
+2025,5,Akron,Toledo,3,45
+2025,5,Baylor,Oklahoma St.,45,27
+2025,5,Lindenwood,Miami (OH),0,38
+2025,5,UConn,Buffalo,20,17
+2025,5,Utah,West Virginia,48,14
+2025,5,Rice,Navy,13,21
+2025,5,California,Boston College,28,24
+2025,5,San Diego St.,NIU,6,3
+2025,5,New Mexico St.,New Mexico,20,38
+2025,5,Tulane,Tulsa,31,14
+2025,5,Hawaii,Air Force,44,35
+2025,5,Middle Tenn.,Kennesaw St.,16,24
+2025,5,Liberty,Old Dominion,7,21
+2025,5,Rhode Island,Western Mich.,14,47
+2025,5,Memphis,Fla. Atlantic,55,26
+2025,5,Virginia Tech,NC State,23,21
+2025,5,Western Ky.,Missouri St.,27,22
+2025,5,Jacksonville St.,Southern Miss.,25,42
+2025,5,San Jose St.,Stanford,29,30
+2025,5,App State,Boise St.,14,47
+2025,5,Washington St.,Colorado St.,20,3
+2025,5,Kentucky,South Carolina,13,35
+2025,5,Marshall,Louisiana,51,54
+2025,5,Louisiana Tech,UTEP,30,11
+2025,6,Sam Houston,New Mexico St.,10,37
+2025,6,West Virginia,BYU,24,38
+2025,6,Charlotte,South Fla.,26,54
+2025,6,Western Ky.,Delaware,27,24
+2025,6,New Mexico,San Jose St.,28,35
+2025,6,Colorado St.,San Diego St.,24,45
+2025,6,Minnesota,Ohio St.,3,42
+2025,6,Miami (FL),Florida St.,28,22
+2025,6,Kent St.,Oklahoma,0,44
+2025,6,Mississippi St.,Texas A&M,9,31
+2025,6,Penn St.,UCLA,37,42
+2025,6,Texas,Florida,21,29
+2025,6,Vanderbilt,Alabama,14,30
+2025,6,Texas Tech,Houston,35,11
+2025,6,Kentucky,Georgia,14,35
+2025,6,Iowa St.,Cincinnati,30,38
+2025,6,Wisconsin,Michigan,10,24
+2025,6,Boise St.,Notre Dame,7,28
+2025,6,Illinois,Purdue,43,27
+2025,6,Virginia,Louisville,30,27
+2025,6,Kansas St.,Baylor,34,35
+2025,6,Air Force,Navy,31,34
+2025,6,Clemson,North Carolina,38,10
+2025,6,Boston College,Pittsburgh,7,48
+2025,6,Ohio,Ball St.,14,20
+2025,6,Army West Point,UAB,31,13
+2025,6,Wake Forest,Virginia Tech,30,23
+2025,6,UTSA,Temple,21,27
+2025,6,Oklahoma St.,Arizona,13,41
+2025,6,Campbell,NC State,10,56
+2025,6,Western Mich.,Massachusetts,21,3
+2025,6,Oregon St.,App State,23,27
+2025,6,Washington,Maryland,24,20
+2025,6,ULM,Northwestern,7,42
+2025,6,FIU,UConn,10,51
+2025,6,Eastern Mich.,Buffalo,30,31
+2025,6,James Madison,Georgia St.,14,7
+2025,6,Central Mich.,Akron,22,28
+2025,6,Syracuse,SMU,18,31
+2025,6,Miami (OH),NIU,25,14
+2025,6,Michigan St.,Nebraska,27,38
+2025,6,Texas St.,Arkansas St.,30,31
+2025,6,Coastal Carolina,Old Dominion,7,47
+2025,6,UNLV,Wyoming,31,17
+2025,6,Fla. Atlantic,Rice,27,21
+2025,6,South Alabama,Troy,24,31
+2025,6,Colorado,TCU,21,35
+2025,6,Kansas,UCF,27,20
+2025,6,Tulsa,Memphis,7,45
+2025,6,Duke,California,45,21
+2025,6,Nevada,Fresno St.,17,20
+2025,7,Missouri St.,Middle Tenn.,22,20
+2025,7,Liberty,UTEP,19,8
+2025,7,Louisiana Tech,Kennesaw St.,7,35
+2025,7,East Carolina,Tulane,19,26
+2025,7,Southern Miss.,Ga. Southern,38,35
+2025,7,Jacksonville St.,Sam Houston,29,27
+2025,7,South Fla.,North Texas,63,36
+2025,7,Rutgers,Washington,19,38
+2025,7,Fresno St.,Colorado St.,21,49
+2025,7,Ohio St.,Illinois,34,16
+2025,7,Indiana,Oregon,30,20
+2025,7,Washington St.,Ole Miss,21,24
+2025,7,Florida,Texas A&M,17,34
+2025,7,Oklahoma,Texas,6,23
+2025,7,Alabama,Missouri,27,24
+2025,7,Kansas,Texas Tech,17,42
+2025,7,Georgia,Auburn,20,10
+2025,7,South Carolina,LSU,10,20
+2025,7,Arkansas,Tennessee,31,34
+2025,7,Virginia Tech,Georgia Tech,20,35
+2025,7,Michigan,Southern California,13,31
+2025,7,NC State,Notre Dame,7,36
+2025,7,BYU,Arizona,33,27
+2025,7,Arizona St.,Utah,10,42
+2025,7,Iowa St.,Colorado,17,24
+2025,7,Pittsburgh,Florida St.,34,31
+2025,7,UCLA,Michigan St.,38,13
+2025,7,Stanford,SMU,10,34
+2025,7,UCF,Cincinnati,11,20
+2025,7,Charlotte,Army West Point,7,24
+2025,7,Miami (OH),Akron,20,7
+2025,7,Louisiana,James Madison,14,24
+2025,7,Houston,Oklahoma St.,39,17
+2025,7,Toledo,Bowling Green,23,28
+2025,7,NIU,Eastern Mich.,10,16
+2025,7,Massachusetts,Kent St.,6,42
+2025,7,Old Dominion,Marshall,24,48
+2025,7,Air Force,UNLV,48,51
+2025,7,Wake Forest,Oregon St.,39,14
+2025,7,Nebraska,Maryland,34,31
+2025,7,Northwestern,Penn St.,22,21
+2025,7,Ball St.,Western Mich.,0,42
+2025,7,App State,Georgia St.,41,20
+2025,7,TCU,Kansas St.,28,41
+2025,7,Navy,Temple,32,31
+2025,7,UAB,Fla. Atlantic,33,53
+2025,7,San Jose St.,Wyoming,28,35
+2025,7,ULM,Coastal Carolina,8,23
+2025,7,Iowa,Wisconsin,37,0
+2025,7,Clemson,Boston College,41,10
+2025,7,Rice,UTSA,13,61
+2025,7,Purdue,Minnesota,20,27
+2025,7,Troy,Texas St.,48,41
+2025,7,New Mexico,Boise St.,25,41
+2025,7,San Diego St.,Nevada,44,10
+2025,7,Utah St.,Hawaii,26,44
+2025,9,Kennesaw St.,FIU,45,26
+2025,9,Western Ky.,Louisiana Tech,28,27
+2025,9,Middle Tenn.,Delaware,28,31
+2025,9,Missouri St.,New Mexico St.,24,17
+2025,9,South Alabama,Georgia St.,38,31
+2025,9,North Texas,Charlotte,54,20
+2025,9,California,Virginia Tech,34,42
+2025,9,Boise St.,Nevada,24,3
+2025,9,UCLA,Indiana,6,56
+2025,9,Texas A&M,LSU,49,25
+2025,9,Alabama,South Carolina,29,22
+2025,9,Wisconsin,Oregon,7,21
+2025,9,Syracuse,Georgia Tech,16,41
+2025,9,Ole Miss,Oklahoma,34,26
+2025,9,Stanford,Miami (FL),7,42
+2025,9,Missouri,Vanderbilt,10,17
+2025,9,BYU,Iowa St.,41,27
+2025,9,Oklahoma St.,Texas Tech,0,42
+2025,9,Virginia,North Carolina,17,16
+2025,9,Tennessee,Kentucky,56,34
+2025,9,South Fla.,Memphis,31,34
+2025,9,Boston College,Louisville,24,38
+2025,9,Baylor,Cincinnati,20,41
+2025,9,Texas,Mississippi St.,45,38
+2025,9,Illinois,Washington,25,42
+2025,9,Houston,Arizona St.,24,16
+2025,9,Michigan,Michigan St.,31,20
+2025,9,Northwestern,Nebraska,21,28
+2025,9,Kansas St.,Kansas,42,17
+2025,9,Bowling Green,Kent St.,21,24
+2025,9,Ohio,Eastern Mich.,28,21
+2025,9,Rutgers,Purdue,27,24
+2025,9,SMU,Wake Forest,12,13
+2025,9,App State,Old Dominion,21,24
+2025,9,Auburn,Arkansas,33,24
+2025,9,Akron,Buffalo,24,16
+2025,9,Utah St.,New Mexico,14,33
+2025,9,UConn,Rice,34,37
+2025,9,Fla. Atlantic,Navy,32,42
+2025,9,Temple,Tulsa,38,37
+2025,9,Toledo,Washington St.,7,28
+2025,9,Ball St.,NIU,7,21
+2025,9,San Diego St.,Fresno St.,23,0
+2025,9,Minnesota,Iowa,3,41
+2025,9,Western Mich.,Miami (OH),17,26
+2025,9,NC State,Pittsburgh,34,53
+2025,9,Massachusetts,Central Mich.,13,38
+2025,9,ULM,Southern Miss.,21,49
+2025,9,TCU,West Virginia,23,17
+2025,9,Louisiana,Troy,23,35
+2025,9,Ga. Southern,Arkansas St.,24,34
+2025,9,Colorado St.,Wyoming,0,28
+2025,9,Colorado,Utah,7,53
+2025,9,Boise St.,Nevada,24,3
